@@ -14,9 +14,9 @@ Welcome to the official technical documentation wiki for **Assistant Emily**, an
 ## 🔗 Main Repository Quick Links
 
 * [GitHub Repository](https://github.com/sparklings/emily)
-* [System Architecture Overview](https://github.com/sparklings/emily/blob/main/docs/architecture.md)
-* [Lossless Syntax Masking Guide](https://github.com/sparklings/emily/blob/main/docs/syntax-masking-pipeline.md)
-* [Video Clipping & Smart Chunking](https://github.com/sparklings/emily/blob/main/docs/video-clipping-and-chunking-guide.md)
-* [Settings & Provider Manual](https://github.com/sparklings/emily/blob/main/docs/settings-and-provider-manual.md)
-* [Troubleshooting & Diagnostics](https://github.com/sparklings/emily/blob/main/docs/troubleshooting.md)
+* [System Architecture Overview](https://github.com/sparklings/emily/blob/master/docs/architecture.md)
+* [Lossless Syntax Masking Guide](https://github.com/sparklings/emily/blob/master/docs/syntax-masking-pipeline.md)
+* [Video Clipping & Smart Chunking](https://github.com/sparklings/emily/blob/master/docs/video-clipping-and-chunking-guide.md)
+* [Settings & Provider Manual](https://github.com/sparklings/emily/blob/master/docs/settings-and-provider-manual.md)
+* [Troubleshooting & Diagnostics](https://github.com/sparklings/emily/blob/master/docs/troubleshooting.md)
 * [Official Documentation Website](https://sparklings.github.io/emily/)
