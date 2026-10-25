@@ -6,6 +6,8 @@ Welcome to the official technical documentation wiki for **Assistant Emily**, an
 
 ## 🔬 Featured Technical Guides
 
+* **[[FreeLLMAPI-Technical-Guide]]**  
+  *Exhaustive architectural analysis and practical deployment guide for integrating FreeLLMAPI — aggregating 34 free providers, 635 endpoints, and ~7.4B tokens/month into a unified OpenAI-compatible endpoint for Assistant Emily.*
 * **[[Markdown-Syntax-Masking-Pipeline-Technical-Guide]]**  
   *Deep-dive engineering specification on client-side lossless syntax masking, UUID token taxonomy, TOCTIME chapter locking, and Obsidian Flavored Markdown (OFM) self-healing normalizer.*
 
@@ -15,6 +17,7 @@ Welcome to the official technical documentation wiki for **Assistant Emily**, an
 
 * [GitHub Repository](https://github.com/sparklings/emily)
 * [System Architecture Overview](https://github.com/sparklings/emily/blob/master/docs/architecture.md)
+* [FreeLLMAPI Integration Guide](https://github.com/sparklings/emily/blob/master/docs/freellmapi-guide.md)
 * [Lossless Syntax Masking Guide](https://github.com/sparklings/emily/blob/master/docs/syntax-masking-pipeline.md)
 * [Video Clipping & Smart Chunking](https://github.com/sparklings/emily/blob/master/docs/video-clipping-and-chunking-guide.md)
 * [Settings & Provider Manual](https://github.com/sparklings/emily/blob/master/docs/settings-and-provider-manual.md)
