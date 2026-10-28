@@ -12,6 +12,9 @@ order: 7
 
 # [제7편] 장애 진단 및 문제 해결 가이드 (Troubleshooting & FAQ)
 
+> 🧭 **위키 내비게이션**: [🏠 위키 홈](Home) · [제1편: 빠른 시작](01-Quick-Start) · [제2편: 연동 설정](02-AI-Providers-Setup) · [제3편: 번역 & 단축키](03-Translation-and-Hotkeys) · [제4편: AI 교열 & 대조](04-Proofreading-and-Diff-Review) · [제5편: 유튜브 자막](05-Video-Clipping-and-Transcripts) · [제6편: 문법 보호](06-Syntax-Masking-and-Safety) · [제7편: FAQ & 해결](07-Troubleshooting) | [FreeLLMAPI 가이드](FreeLLMAPI-Technical-Guide) · [문법 마스킹 가이드](Markdown-Syntax-Masking-Pipeline-Technical-Guide)
+
+
 > **Assistant Emily** 사용 중 통신 장애, 설정 오류, 단축키 충돌 등 예상치 못한 문제를 만났을 때 빠르게 원인을 진단하고 해결할 수 있는 공식 문제 해결 가이드입니다.
 
 ---
@@ -92,3 +95,10 @@ order: 7
 ## 💡 추가 문의 및 지원
 
 * 해결되지 않는 문제나 버그가 있다면 [GitHub Issues](https://github.com/sparklings/emily/issues) 에 로그와 함께 제보해 주시면 신속하게 개선해 드립니다.
+
+---
+
+## 🧭 위키 내비게이션
+| 이전 단계 | 현재 페이지 | 다음 단계 |
+| :---: | :---: | :---: |
+| [◀ 제6편: OFM 문법 마스킹 & 보호](06-Syntax-Masking-and-Safety) | **제7편: 장애 진단 & FAQ** | [FreeLLMAPI 아키텍처 가이드 ▶](FreeLLMAPI-Technical-Guide) |

@@ -1,4 +1,7 @@
 # Lossless Markdown Syntax Masking Pipeline Technical Guide
+
+> 🧭 **위키 내비게이션**: [🏠 위키 홈](Home) · [제1편: 빠른 시작](01-Quick-Start) · [제2편: 연동 설정](02-AI-Providers-Setup) · [제3편: 번역 & 단축키](03-Translation-and-Hotkeys) · [제4편: AI 교열 & 대조](04-Proofreading-and-Diff-Review) · [제5편: 유튜브 자막](05-Video-Clipping-and-Transcripts) · [제6편: 문법 보호](06-Syntax-Masking-and-Safety) · [제7편: FAQ & 해결](07-Troubleshooting) | [FreeLLMAPI 가이드](FreeLLMAPI-Technical-Guide) · [문법 마스킹 가이드](Markdown-Syntax-Masking-Pipeline-Technical-Guide)
+
 ### 옵시디언 마크다운 문법 무손실 마스킹 및 자가 치유 파이프라인
 
 본 문서는 **Assistant Emily** 에서 대형 언어 모델(LLM)을 활용하여 번역, 교열, 서식 정합을 수행할 때, 옵시디언 고유 문법(Obsidian Flavored Markdown, OFM), LaTeX 수식, 위키링크, 코드 블록, 그리고 영상 목차 타임스탬프를 100% 무손실로 보존하기 위해 채택한 **클라이언트 사이드 인메모리 문법 마스킹 파이프라인(Syntax Masking Pipeline)** 의 내부 메커니즘과 공학적 설계 명세를 기술합니다.
@@ -142,3 +145,10 @@ Assistant Emily의 문법 마스킹 파이프라인은 `tests/integration_test.m
 * **[TC-60] 옵시디언 마크다운 정규화 엔진 자가 치유 검증**: 인라인 HTML 변환, 헤딩 개행 보정, 콜아웃 인용 부호 복원 검증.
 * **[TC-63] 이미지 및 동영상 임베드 100% 무손실 마스킹 및 복원 검증**: 마크다운 이미지 및 위키 미디어 태그 무손실 복원 검증.
 * **[TC-66] 영역 분할 기반 동영상 링크, 목차 타임스탬프, 메타데이터 줄바꿈 100% 보존 검증**: 목차가 한 줄로 뭉개지지 않고 `- 1:57 초보자`로 보존되는지 검증.
+
+---
+
+## 🧭 위키 내비게이션
+| 이전 단계 | 현재 페이지 | 위키 홈 |
+| :---: | :---: | :---: |
+| [◀ FreeLLMAPI 아키텍처 가이드](FreeLLMAPI-Technical-Guide) | **OFM 무손실 문법 마스킹 파이프라인** | [🏠 위키 대문 (Home)](Home) |

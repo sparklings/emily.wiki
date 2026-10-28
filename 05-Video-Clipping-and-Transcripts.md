@@ -13,6 +13,9 @@ order: 5
 
 # [제5편] 유튜브 자막 및 웹 클리핑 노트 무손실 정제 매뉴얼
 
+> 🧭 **위키 내비게이션**: [🏠 위키 홈](Home) · [제1편: 빠른 시작](01-Quick-Start) · [제2편: 연동 설정](02-AI-Providers-Setup) · [제3편: 번역 & 단축키](03-Translation-and-Hotkeys) · [제4편: AI 교열 & 대조](04-Proofreading-and-Diff-Review) · [제5편: 유튜브 자막](05-Video-Clipping-and-Transcripts) · [제6편: 문법 보호](06-Syntax-Masking-and-Safety) · [제7편: FAQ & 해결](07-Troubleshooting) | [FreeLLMAPI 가이드](FreeLLMAPI-Technical-Guide) · [문법 마스킹 가이드](Markdown-Syntax-Masking-Pipeline-Technical-Guide)
+
+
 > 유튜브 요약 확장 프로그램(YouTube Summary with ChatGPT, Glasp 등)이나 옵시디언 공식 웹 클리퍼로 스크랩한 강의 자막은 수초 단위로 파편화되어 읽기 어렵고, 일반 번역기를 돌리면 상단 영상 링크와 목차가 뭉개지는 치명적인 문제가 발생합니다. **Assistant Emily** 가 이를 어떻게 완벽하게 구조화하고 정제하는지 안내합니다.
 
 ---
@@ -113,3 +116,10 @@ Assistant Emily로 번역을 실행하면 다음과 같이 **자막 타임스탬
 옵시디언의 링크, 수식, 서식이 번역 중 어떻게 보호되는지 그 심층 원리를 살펴보세요:
 
 * ➡️ **[제6편: 옵시디언 고유 문법(OFM) 무손실 마스킹 및 서식 보호 원리](06-Syntax-Masking-and-Safety)**
+
+---
+
+## 🧭 위키 내비게이션
+| 이전 단계 | 현재 페이지 | 다음 단계 |
+| :---: | :---: | :---: |
+| [◀ 제4편: AI 교열 & 대조 검토](04-Proofreading-and-Diff-Review) | **제5편: 유튜브 자막 & 웹클리핑** | [제6편: OFM 문법 마스킹 & 보호 ▶](06-Syntax-Masking-and-Safety) |

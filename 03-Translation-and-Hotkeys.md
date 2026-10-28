@@ -12,6 +12,9 @@ order: 3
 
 # [제3편] 스마트 마크다운 번역 & 단축키 실전 활용 매뉴얼
 
+> 🧭 **위키 내비게이션**: [🏠 위키 홈](Home) · [제1편: 빠른 시작](01-Quick-Start) · [제2편: 연동 설정](02-AI-Providers-Setup) · [제3편: 번역 & 단축키](03-Translation-and-Hotkeys) · [제4편: AI 교열 & 대조](04-Proofreading-and-Diff-Review) · [제5편: 유튜브 자막](05-Video-Clipping-and-Transcripts) · [제6편: 문법 보호](06-Syntax-Masking-and-Safety) · [제7편: FAQ & 해결](07-Troubleshooting) | [FreeLLMAPI 가이드](FreeLLMAPI-Technical-Guide) · [문법 마스킹 가이드](Markdown-Syntax-Masking-Pipeline-Technical-Guide)
+
+
 > **Assistant Emily** 는 단순한 텍스트 번역기가 아닙니다. 내부 위키링크(`[[Note]]`), 태그, LaTeX 수식, 코드 블록을 안전하게 지켜내며, 단축키 하나로 마크다운 문서를 원하는 방식(원문 아래 덧붙이기, 단락별 1:1 대조, 전체 완역)으로 변환합니다.
 
 ---
@@ -125,3 +128,10 @@ Attention mechanisms allow models to focus on relevant parts of the input sequen
 번역된 결과를 교열하고 시각적 대조 모달로 검토하는 방법을 알아보세요:
 
 * ➡️ **[제4편: 전문 AI 마크다운 교열 및 실시간 대조 검토 모달 활용 매뉴얼](04-Proofreading-and-Diff-Review)**
+
+---
+
+## 🧭 위키 내비게이션
+| 이전 단계 | 현재 페이지 | 다음 단계 |
+| :---: | :---: | :---: |
+| [◀ 제2편: FreeLLMAPI 연동 및 설정](02-AI-Providers-Setup) | **제3편: 스마트 번역 & 단축키** | [제4편: AI 교열 & 대조 검토 ▶](04-Proofreading-and-Diff-Review) |

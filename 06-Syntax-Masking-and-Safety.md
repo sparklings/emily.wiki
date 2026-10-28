@@ -13,6 +13,9 @@ order: 6
 
 # [제6편] 옵시디언 고유 문법(OFM) 무손실 마스킹 및 서식 보호 원리
 
+> 🧭 **위키 내비게이션**: [🏠 위키 홈](Home) · [제1편: 빠른 시작](01-Quick-Start) · [제2편: 연동 설정](02-AI-Providers-Setup) · [제3편: 번역 & 단축키](03-Translation-and-Hotkeys) · [제4편: AI 교열 & 대조](04-Proofreading-and-Diff-Review) · [제5편: 유튜브 자막](05-Video-Clipping-and-Transcripts) · [제6편: 문법 보호](06-Syntax-Masking-and-Safety) · [제7편: FAQ & 해결](07-Troubleshooting) | [FreeLLMAPI 가이드](FreeLLMAPI-Technical-Guide) · [문법 마스킹 가이드](Markdown-Syntax-Masking-Pipeline-Technical-Guide)
+
+
 > 옵시디언(Obsidian) 환경에서 LLM을 사용할 때 가장 흔히 겪는 공포는 번역기가 소중한 내부 링크(`[[Note]]`)를 일반 영어로 오역하거나 수식 기호를 망가뜨리는 것입니다. **Assistant Emily** 가 어떻게 마크다운 문법 구조를 100% 무손실 상태로 보존하고 자가 치유하는지 안내합니다.
 
 ---
@@ -98,3 +101,10 @@ Assistant Emily의 `MarkdownMasker` 는 LLM에게 프롬프트를 전달하기 �
 플러그인 사용 중 발생할 수 있는 오류나 궁금증을 해결하는 방법을 살펴보세요:
 
 * ➡️ **[제7편: 장애 진단 및 문제 해결 가이드 (Troubleshooting & FAQ)](07-Troubleshooting)**
+
+---
+
+## 🧭 위키 내비게이션
+| 이전 단계 | 현재 페이지 | 다음 단계 |
+| :---: | :---: | :---: |
+| [◀ 제5편: 유튜브 자막 & 웹클리핑](05-Video-Clipping-and-Transcripts) | **제6편: OFM 문법 마스킹 & 보호** | [제7편: 장애 진단 & FAQ ▶](07-Troubleshooting) |

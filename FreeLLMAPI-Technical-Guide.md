@@ -18,6 +18,9 @@ sources:
 ---
 
 # FreeLLMAPI Integration & Core Architecture Technical Guide
+
+> 🧭 **위키 내비게이션**: [🏠 위키 홈](Home) · [제1편: 빠른 시작](01-Quick-Start) · [제2편: 연동 설정](02-AI-Providers-Setup) · [제3편: 번역 & 단축키](03-Translation-and-Hotkeys) · [제4편: AI 교열 & 대조](04-Proofreading-and-Diff-Review) · [제5편: 유튜브 자막](05-Video-Clipping-and-Transcripts) · [제6편: 문법 보호](06-Syntax-Masking-and-Safety) · [제7편: FAQ & 해결](07-Troubleshooting) | [FreeLLMAPI 가이드](FreeLLMAPI-Technical-Guide) · [문법 마스킹 가이드](Markdown-Syntax-Masking-Pipeline-Technical-Guide)
+
 ### 무료 다중 LLM 프로바이더 집약 프록시 연동 및 엔지니어링 가이드
 
 본 문서는 **Assistant Emily** 플러그인 사용자가 로컬 VRAM 제약이나 GPU 인프라의 한계를 극복하고, 34개 이상의 무료 LLM 프로바이더 자원을 무제한에 가깝게 단일 OpenAI 호환 엔드포인트로 통합 집약하는 **FreeLLMAPI** 프록시의 아키텍처와 단계별 셀프 호스팅 및 실전 연동 절차를 다룹니다.
@@ -330,3 +333,10 @@ FreeLLMAPI의 모든 설정, 등록된 키, 통계 데이터는 SQLite 데이터
 **FreeLLMAPI** 는 로컬 VRAM의 물리적 한계로 고성능 대형 모델을 상시 구동하기 어려운 환경에서, 전 세계 무료 LLM 자원을 단 하나의 고신뢰성 엔드포인트로 묶어주는 가장 완벽한 대안 인프라입니다.
 
 **Assistant Emily** 의 **무손실 마크다운 문법 마스킹 파이프라인(Syntax Masking Pipeline)** 과 **FreeLLMAPI** 의 **지능형 다중 프로바이더 자동 우회 라우팅** 을 결합함으로써, 사용자는 비용 걱정이나 레이트 리밋 중단 없이 옵시디언 노트의 대용량 번역, 교열, 서식 자가 치유를 최고 수준의 품질로 누릴 수 있습니다.
+
+---
+
+## 🧭 위키 내비게이션
+| 이전 단계 | 현재 페이지 | 다음 단계 |
+| :---: | :---: | :---: |
+| [◀ 제7편: 장애 진단 & FAQ](07-Troubleshooting) | **FreeLLMAPI 아키텍처 및 연동 가이드** | [OFM 무손실 문법 마스킹 가이드 ▶](Markdown-Syntax-Masking-Pipeline-Technical-Guide) |

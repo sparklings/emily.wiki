@@ -11,6 +11,9 @@ order: 2
 
 # [제2편] FreeLLMAPI 연동 및 기기별 프로필 설정 매뉴얼
 
+> 🧭 **위키 내비게이션**: [🏠 위키 홈](Home) · [제1편: 빠른 시작](01-Quick-Start) · [제2편: 연동 설정](02-AI-Providers-Setup) · [제3편: 번역 & 단축키](03-Translation-and-Hotkeys) · [제4편: AI 교열 & 대조](04-Proofreading-and-Diff-Review) · [제5편: 유튜브 자막](05-Video-Clipping-and-Transcripts) · [제6편: 문법 보호](06-Syntax-Masking-and-Safety) · [제7편: FAQ & 해결](07-Troubleshooting) | [FreeLLMAPI 가이드](FreeLLMAPI-Technical-Guide) · [문법 마스킹 가이드](Markdown-Syntax-Masking-Pipeline-Technical-Guide)
+
+
 > **Assistant Emily** 는 **FreeLLMAPI** 전용으로 설계된 AI 마크다운 페어 어시스턴트입니다. 전 세계 34개 이상의 무료 LLM(월 약 74억 토큰, 635개 엔드포인트)을 단 하나의 키로 제로 비용에 활용하며, 여러 기기를 오가며 작업할 때 설정 충돌 없이 최적화하는 기기별 프로필 관리법을 안내합니다.
 
 ---
@@ -102,3 +105,10 @@ flowchart TD
 FreeLLMAPI 연결을 성공적으로 마치셨다면, 이제 실전 번역 기능과 단축키를 활용하는 방법을 살펴보세요:
 
 * ➡️ **[제3편: 스마트 마크다운 번역 & 단축키 실전 활용 매뉴얼](03-Translation-and-Hotkeys)**
+
+---
+
+## 🧭 위키 내비게이션
+| 이전 단계 | 현재 페이지 | 다음 단계 |
+| :---: | :---: | :---: |
+| [◀ 제1편: 3분 빠른 시작 & 설치](01-Quick-Start) | **제2편: FreeLLMAPI 연동 및 설정** | [제3편: 스마트 번역 & 단축키 ▶](03-Translation-and-Hotkeys) |

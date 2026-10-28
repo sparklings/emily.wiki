@@ -11,6 +11,9 @@ order: 1
 
 # [제1편] 3분 빠른 시작 & 플러그인 설치 가이드
 
+> 🧭 **위키 내비게이션**: [🏠 위키 홈](Home) · [제1편: 빠른 시작](01-Quick-Start) · [제2편: 연동 설정](02-AI-Providers-Setup) · [제3편: 번역 & 단축키](03-Translation-and-Hotkeys) · [제4편: AI 교열 & 대조](04-Proofreading-and-Diff-Review) · [제5편: 유튜브 자막](05-Video-Clipping-and-Transcripts) · [제6편: 문법 보호](06-Syntax-Masking-and-Safety) · [제7편: FAQ & 해결](07-Troubleshooting) | [FreeLLMAPI 가이드](FreeLLMAPI-Technical-Guide) · [문법 마스킹 가이드](Markdown-Syntax-Masking-Pipeline-Technical-Guide)
+
+
 > **Assistant Emily** 를 처음 설치하셨나요? 3분 만에 플러그인을 활성화하고, 무료 AI 모델을 연결하여 첫 번째 번역 작업을 성공적으로 마칠 수 있는 단계별 튜토리얼입니다.
 
 ---
@@ -106,3 +109,10 @@ Assistant Emily는 단순 단축키 도구를 넘어 강력한 전용 제어 사
 * ➡️ **[제2편: AI 프로바이더 연결 및 기기별 프로필 설정 매뉴얼](02-AI-Providers-Setup)**
 * ➡️ **[제3편: 스마트 마크다운 번역 & 단축키 실전 활용 매뉴얼](03-Translation-and-Hotkeys)**
 * ➡️ **[제4편: 전문 AI 마크다운 교열 및 실시간 대조 검토 모달 활용 매뉴얼](04-Proofreading-and-Diff-Review)**
+
+---
+
+## 🧭 위키 내비게이션
+| 시작 | 현재 페이지 | 다음 단계 |
+| :---: | :---: | :---: |
+| [🏠 위키 대문 (Home)](Home) | **제1편: 3분 빠른 시작 & 설치** | [제2편: FreeLLMAPI 연동 및 설정 ▶](02-AI-Providers-Setup) |

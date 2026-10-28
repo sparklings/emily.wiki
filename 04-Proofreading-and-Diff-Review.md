@@ -12,6 +12,9 @@ order: 4
 
 # [제4편] 전문 AI 마크다운 교열 및 실시간 대조 검토 모달 활용 매뉴얼
 
+> 🧭 **위키 내비게이션**: [🏠 위키 홈](Home) · [제1편: 빠른 시작](01-Quick-Start) · [제2편: 연동 설정](02-AI-Providers-Setup) · [제3편: 번역 & 단축키](03-Translation-and-Hotkeys) · [제4편: AI 교열 & 대조](04-Proofreading-and-Diff-Review) · [제5편: 유튜브 자막](05-Video-Clipping-and-Transcripts) · [제6편: 문법 보호](06-Syntax-Masking-and-Safety) · [제7편: FAQ & 해결](07-Troubleshooting) | [FreeLLMAPI 가이드](FreeLLMAPI-Technical-Guide) · [문법 마스킹 가이드](Markdown-Syntax-Masking-Pipeline-Technical-Guide)
+
+
 > 번역을 마쳤거나 직접 작성한 마크다운 문서의 품질을 한 차원 높이고 싶으신가요? **Assistant Emily** 는 맞춤법, 문법, 문맥 흐름을 정밀 교열하며, 원문과 수정문을 나란히 비교하고 수정한 내용을 에디터 화면에 즉각 실시간 반영할 수 있는 인터랙티브 대조 검토 모달을 제공합니다.
 
 ---
@@ -116,3 +119,10 @@ flowchart TD
 유튜브 강의 자막이나 웹 클리핑 노트를 다룰 때 발생하는 타임스탬프 뭉개짐과 레이아웃 파괴를 방지하는 방법을 알아보세요:
 
 * ➡️ **[제5편: 유튜브 자막 및 웹 클리핑 노트 무손실 정제 매뉴얼](05-Video-Clipping-and-Transcripts)**
+
+---
+
+## 🧭 위키 내비게이션
+| 이전 단계 | 현재 페이지 | 다음 단계 |
+| :---: | :---: | :---: |
+| [◀ 제3편: 스마트 번역 & 단축키](03-Translation-and-Hotkeys) | **제4편: AI 교열 & 대조 검토** | [제5편: 유튜브 자막 & 웹클리핑 ▶](05-Video-Clipping-and-Transcripts) |
